@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.swp
+*~
+
+# draw.io backups / temp
+*.bkp
+*.dtmp
+.$*
+
+# Office temp files
+~$*
+
+# Logs / temp
+*.log
+*.tmp
