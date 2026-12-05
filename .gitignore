@@ -25,3 +25,6 @@ $RECYCLE.BIN/
 # Logs / temp
 *.log
 *.tmp
+
+# Task4: private keys of k8s users
+Task4/users-certs/
